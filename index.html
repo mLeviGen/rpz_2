@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Навчальний полярний графік</title><link rel="stylesheet" href="style.css">
+<script defer src="model.js"></script><script defer src="app.js"></script></head>
+<body><main><header><p class="eyebrow">ЛАБОРАТОРНО-ПРАКТИЧНЕ ЗАНЯТТЯ №2</p><h1>Візуалізація вимірювань радара</h1><p class="subtitle">Полярний графік навчального емулятора.</p></header>
+<div class="layout"><section class="frame graphic" aria-labelledby="graph-title"><h2 id="graph-title">Полярний екран</h2>
+<svg id="chart" viewBox="0 0 600 600" role="img" aria-label="Полярний графік: нуль градусів угорі, відлік за годинниковою стрілкою, радіус 150 кілометрів"><g id="grid"></g><g id="beam"></g><g id="dots"></g></svg>
+<p class="legend"><span></span> Нове відбиття <span class="old"></span> Попередні відліки</p></section>
+<aside class="frame sidebar"><h2>Джерело даних</h2><label for="address">Локальна адреса WebSocket</label>
+<input id="address" type="url" value="ws://localhost:21700" autocomplete="off" spellcheck="false">
+<div class="actions"><button id="connect" class="primary">Підключити</button><button id="stop">Зупинити</button></div>
+<p class="status" id="status" role="status">Підключення до навчального емулятора…</p>
+<dl><div><dt>Кут</dt><dd id="azimuth">—</dd></div><div><dt>Відліки на графіку</dt><dd id="count">0</dd></div><div><dt>Повідомлення</dt><dd id="frames">0</dd></div><div><dt>Некоректні повідомлення</dt><dd id="rejected">0</dd></div></dl>
+<p class="hint">0° відповідає півночі, 90° — сходу. Точки згасають за три оберти. Порожній пакет оновлює кут, але не додає відбиття.</p></aside></div>
+</main></body></html>
